@@ -1,0 +1,684 @@
+[
+  {
+    "id": 1,
+    "slug": "nostrils",
+    "name": "Nostrils (Nares)",
+    "region": "Upper Respiratory Entrance",
+    "image": "/images/nostrils.jpg",
+    "summary": "External paired openings of the respiratory tract susceptible to infectious, viral, and traumatic mucosal lesions across livestock and companion species.",
+    "diseases": [
+      {
+        "title": "Progressive Atrophic Rhinitis (PAR)",
+        "species": "Pigs (Swine), mainly young pigs and piglets (especially aged 3 to 8 weeks).",
+        "pathogens": "Toxigenic strains of Pasteurella multocida (Types A and D; secretes dermonecrotic Pasteurella multocida toxin, PMT); Bordetella bronchiseptica (causes mild, reversible non-progressive AR and acts as a predisposing or contributing pathogen).",
+        "pathogenesis": [
+          "B. bronchiseptica adheres to ciliated epithelium (via filamentous hemagglutinin and pertactin) and secretes tracheal cytotoxin, causing ciliostasis and epithelial damage.",
+          "Damaged mucosa facilitates colonization by toxigenic P. multocida.",
+          "PMT activates Rho GTPase via G-proteins, inhibiting osteoblasts (reducing bone formation) and stimulating osteoclasts (increasing bone resorption).",
+          "Progressive atrophy of nasal turbinate bones ensues, distorting the nasal septum and snout."
+        ],
+        "macroscopic": "Atrophy of nasal turbinates (ventral scroll of ventral turbinate affected first); deviation of nasal septum; shortening or twisting of upper jaw (brachygnathia superior); snout deformation; purulent nasal discharge in active cases; nasal bleeding in severe cases.",
+        "microscopic": "Degeneration and destruction of nasal mucosal epithelium and cilia; mucopurulent rhinitis; squamous metaplasia; lymphoplasmacytic infiltration in lamina propria; atrophy of submucosal glands; pronounced osteoclastic bone resorption (increased osteoclasts and Howship's lacunae), decreased osteoblasts, and replacement of thin bone trabeculae by fibrous connective tissue.",
+        "images": [
+          "/images/nostrolis/case 1 PAR.jpg"
+        ]
+      },
+      {
+        "title": "Contagious Ecthyma (Orf / Contagious Pustular Dermatitis)",
+        "species": "Sheep, goats, and occasionally other susceptible ruminants.",
+        "pathogens": "Orf virus (Parapoxvirus; Family: Poxviridae).",
+        "pathogenesis": [
+          "Virus enters through damaged skin and infects epidermal keratinocytes.",
+          "Viral replication causes cellular degeneration and epidermal proliferation.",
+          "Inflammation and necrosis develop, progressing to thick crust formation."
+        ],
+        "macroscopic": "Papules around the nostrils; proliferative dermatitis; thick crust formation; ulceration around the nasal openings; swelling of the muzzle; severe lesions may partially obstruct the nostrils.",
+        "microscopic": "Epidermal hyperplasia; ballooning degeneration of keratinocytes; hydropic degeneration; epithelial necrosis; parakeratotic hyperkeratosis; neutrophilic inflammatory infiltration; intracytoplasmic eosinophilic inclusion bodies.",
+        "images": [
+          "/images/nostrolis/case 2 continous ecthyma.jpg"
+        ]
+      },
+      {
+        "title": "Foot-and-Mouth Disease (FMD)",
+        "species": "Cattle, sheep, goats, pigs, and other cloven-hoofed animals.",
+        "pathogens": "Foot-and-mouth disease virus (FMDV; Genus: Aphthovirus, Family: Picornaviridae).",
+        "pathogenesis": [
+          "Virus enters via respiratory or digestive route with initial replication in nasopharyngeal mucosa in cattle.",
+          "Spreads through lymphatic circulation and blood (viremia) to replicate in epithelial cells of muzzle, nostrils, mouth, and feet.",
+          "Cellular degeneration leads to vesicle formation; vesicles rupture and leave erosions."
+        ],
+        "macroscopic": "Vesicles around the nostrils and muzzle; fluid-filled blisters; ruptured vesicles; erosions and ulcers; hemorrhagic lesions; nasal discharge.",
+        "microscopic": "Ballooning degeneration of epithelial cells; intercellular edema (spongiosis); necrosis of epithelial cells; separation of the epithelium from underlying tissue; vesicle formation within the stratum spinosum; inflammatory cell infiltration.",
+        "images": [
+          "/images/nostrolis/case 3 FMD.jpg"
+        ]
+      },
+      {
+        "title": "Nasal Septal Deviation / Fracture",
+        "species": "Horses.",
+        "pathogens": "Non-infectious (Trauma).",
+        "pathogenesis": [
+          "Trauma ruptures vessels, forming a hematoma that strips perichondrium.",
+          "Leads to ischemic necrosis and chronic fibrotic or osseous deformity."
+        ],
+        "macroscopic": "Cartilage/bone bending or fracture; acute hematoma/swelling; chronic fibrosis or ossification.",
+        "microscopic": "Acute hemorrhage and cartilage disruption; chronic fibrosis, hemosiderin-laden macrophages, and metaplasia.",
+        "images": [
+          "/images/nostrolis/Case 4 nasal septal fracture.jpg"
+        ]
+      },
+      {
+        "title": "Glanders (Malleus - Nasal Form)",
+        "species": "Equidae (donkeys typically develop acute form; mules acute or subacute; horses most commonly chronic form), carnivores (e.g., cats, lions via infected meat), and humans (serious zoonotic disease).",
+        "pathogens": "Burkholderia mallei (Gram-negative, non-motile intracellular bacillus).",
+        "pathogenesis": [
+          "Infection via contaminated food/water, inhalation, or skin wounds penetrates pharyngeal, respiratory, or intestinal mucosa.",
+          "Enters lymphatics to regional lymph nodes followed by bacteremia, localizing in lungs, nasal mucosa/septum, and skin/lymphatics ('farcy').",
+          "Resists phagocytosis (capsule and Type III secretion system) and survives in macrophages, causing lymphangitis, vasculitis, and chronic pyogranulomatous necrosis ending in stellate scars."
+        ],
+        "macroscopic": "Small gray-yellow nodules with hyperemic halo on nasal septum and turbinates that rupture into deep irregular crater-like ulcers with raised edges; ulcers coalesce, may perforate the nasal septum, and heal as characteristic stellate (star-shaped) scars.",
+        "microscopic": "Pyogranulomatous nodules with central necrosis containing fragmented neutrophils and karyorrhexis, surrounded by epithelioid macrophages, multinucleated giant cells, lymphocytes, plasma cells, and a fibrous capsule in chronic cases; epithelial ulceration with fibrinopurulent exudate; vasculitis and thrombosis; late-stage fibrosis forming stellate scars.",
+        "images": [
+          "/images/nostrolis/case 5 glanders nasal form.jpg"
+        ]
+      },
+      {
+        "title": "Rhinosporidiosis",
+        "species": "Dogs (most common), horses, mules, cattle, occasionally cats, and humans (prevalent in tropical regions such as India, Africa, and South America; associated with stagnant water).",
+        "pathogens": "Rhinosporidium seeberi (aquatic protist belonging to the class Mesomycetozoea).",
+        "pathogenesis": [
+          "Traumatized nasal mucosa is exposed to contaminated water or soil; endospores enter mucosa and transform into trophocytes.",
+          "Trophocytes enlarge into large sporangia (100-400 um) containing thousands of endospores.",
+          "Sporangial rupture releases endospores locally, driving chronic granulomatous inflammation and polypoid hyperplasia without systemic spread."
+        ],
+        "macroscopic": "Single or multiple pedunculated or sessile pink-to-red friable polyps in the anterior nasal cavity or nasal septum; granular 'strawberry-like' surface with pinpoint white dots (sporangia); bleeds easily.",
+        "microscopic": "Fibrovascular polyp covered by hyperplastic respiratory epithelium (with occasional squamous metaplasia); vascular stroma containing small thin-walled trophocytes and large thick-walled mature sporangia filled with endospores (PAS- and GMS-positive); lymphoplasmacytic, neutrophilic, and granulomatous infiltration with multinucleated giant cells around ruptured sporangia.",
+        "images": [
+          "/images/nostrolis/case 6 Rhinosporidiosis.jpg"
+        ]
+      },
+      {
+        "title": "Uremic / Irritant Nasal Septal Necrosis",
+        "species": "Horses.",
+        "pathogens": "Non-infectious (Uremia, inhaled irritants/ammonia).",
+        "pathogenesis": [
+          "Diffused urea converted by bacterial urease into ammonia—or direct inhaled irritants—damages respiratory epithelium and local blood vessels."
+        ],
+        "macroscopic": "Erosions, ulcers, and gray-yellow necrotic plaques with fibrinopurulent exudate on septal mucosa.",
+        "microscopic": "Epithelial necrosis and ulceration, congestion, fibrinoid vessel changes (uremia), and mixed inflammatory infiltration.",
+        "images": [
+          "/images/nostrolis/case 7 Uremic Irritant Nasal Septal Necrosis.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "nasal-cavity",
+    "name": "Nasal Cavity",
+    "region": "Upper Conducting Airway",
+    "image": "/images/nasalcavity.jpg",
+    "summary": "Primary mucosal chamber responsible for air filtration, warming, and humidification, vulnerable to amyloid deposition, exudative rhinitis, and epithelial neoplasia.",
+    "diseases": [
+      {
+        "title": "Nasal Amyloidosis (Localized Amyloidosis)",
+        "species": "Primarily reported in horses (Equine); nasal involvement in other species is rare.",
+        "pathogens": "Non-infectious (abnormal extracellular deposition of insoluble amyloid proteins, particularly AL-type amyloid composed of immunoglobulin light chains).",
+        "pathogenesis": [
+          "Abnormal production/processing of immunoglobulin light chains causes protein misfolding and aggregation into insoluble beta-pleated sheet amyloid fibrils.",
+          "Extracellular accumulation in nasal mucosal connective tissue causes tissue compression, fibrosis, and nodular masses leading to obstruction and epistaxis."
+        ],
+        "macroscopic": "Irregular, firm, multinodular pale yellowish-white masses within the nasal mucosa; mucosal thickening and swelling; occasional mucosal ulceration; partial or complete nasal obstruction; epistaxis.",
+        "microscopic": "Homogeneous, amorphous, eosinophilic extracellular deposits in connective tissue and around blood vessels and nasal glands; infiltration of lymphocytes and plasma cells; occasional multinucleated giant cells; surrounding fibrosis; orange-red staining with Congo red showing apple-green birefringence under polarized light.",
+        "images": [
+          "/images/Nasal cavity/case 1 Nasal Amyloidosis.jpg"
+        ]
+      },
+      {
+        "title": "Fibrinous Rhinitis",
+        "species": "Cattle, horses, pigs, dogs.",
+        "pathogens": "Aspergillus spp. (fungal infection); bacterial infections associated with severe mucosal injury.",
+        "pathogenesis": [
+          "Infection or severe injury damages nasal mucosa, releasing inflammatory mediators that increase vascular permeability.",
+          "Fibrinogen escapes blood vessels, converts to fibrin, and mixes with inflammatory cells and debris to form fibrinous exudate while severe inflammation causes epithelial necrosis and ulceration."
+        ],
+        "macroscopic": "Swelling and congestion of nasal mucosa; yellowish-white or gray fibrinous exudate/membranes covering mucosa; epithelial necrosis and ulceration; partial obstruction of nasal passages.",
+        "microscopic": "Perivascular edema with fibrin, sparse mucosal neutrophils, and superficial plaques of fibrin strands mixed with leukocytes and cellular debris over necrotic and ulcerated epithelium (severe fibrinonecrotizing rhinitis in aspergillosis).",
+        "images": [
+          "/images/Nasal cavity/case 2 Fibrinous Rhinitis..jpg"
+        ]
+      },
+      {
+        "title": "Granulomatous Rhinitis",
+        "species": "Various animal species depending on causative pathogen (horses, mules, cattle, dogs).",
+        "pathogens": "Mycobacterium intracellulare (horses); Conidiobolus coronatus (horses); Pseudallescheria boydii species complex (cattle); Drechslera halodes (cattle); Rhinosporidium seeberi (horses, mules, dogs).",
+        "pathogenesis": [
+          "Pathogens enter nasal cavity via inhalation or direct contact and persist in nasal tissue.",
+          "Macrophage activation and accumulation of epithelioid and multinucleated giant cells drive granuloma formation, chronic lymphoplasmacytic infiltration, and peripheral fibrosis creating obstructive nodules/masses."
+        ],
+        "macroscopic": "Thickening of nasal mucosa; multiple firm, grayish-white or yellowish nodules or granulomatous masses; nasal discharge; narrowing or obstruction of nasal passages in severe cases.",
+        "microscopic": "Mucosal granulomas composed of epithelioid macrophages, multinucleated giant cells, lymphocytes, plasma cells, and fibroblasts; central necrosis in some infections; fibrosis in chronic lesions.",
+        "images": [
+          "/images/Nasal cavity/case 3 Granulomatous Rhinitis.jpg"
+        ]
+      },
+      {
+        "title": "Purulent (Suppurative) Rhinitis",
+        "species": "Cattle, pigs, horses, dogs, and cats.",
+        "pathogens": "Pasteurella multocida, Bordetella bronchiseptica, and Streptococcus equi.",
+        "pathogenesis": [
+          "Bacterial invasion of the nasal mucosa triggers an acute inflammatory response, causing marked neutrophil accumulation and formation of purulent exudate."
+        ],
+        "macroscopic": "Nasal cavity contains thick, opaque purulent exudate varying from white to green or brown depending on the bacterial species.",
+        "microscopic": "Marked neutrophilic infiltration in the nasal mucosa and submucosa with plaques of purulent exudate on the mucosal surface.",
+        "images": [
+          "/images/Nasal cavity/case 4 Purulent Suppurative  Rhinitis.jpg"
+        ]
+      },
+      {
+        "title": "Nasal Squamous Cell Carcinoma (SCC)",
+        "species": "Humans, cats, and dogs.",
+        "pathogens": "Non-infectious UV/UVB radiation (primary); viral factors (papillomaviruses, FeLV/FIV in cats); secondary opportunistic bacteria; fungi (Aspergillus, Cryptococcus); parasites (myiasis).",
+        "pathogenesis": [
+          "Chronic UVB exposure or persistent irritation/inflammation causes cumulative DNA damage and mutations in squamous epithelial cells.",
+          "Loss of growth control leads to uncontrolled proliferation and local invasion destroying turbinates, nasal septum, sinuses, facial bones, and orbit."
+        ],
+        "macroscopic": "Nasal planum: early small, red, scaly, crusted, or depigmented non-healing patches progressing to persistent ulcers, erosions, and raised firm plaque-like or cauliflower-like masses (white, pale pink, or red-streaked, bleeding easily). Intranasal: firm, fleshy, irregular, or friable masses; mucopurulent or bloody discharge; destruction of turbinates, septum, and surrounding bones; facial swelling, asymmetry, exophthalmos, or third-eyelid elevation.",
+        "microscopic": "Invasive nests, cords, trabeculae, or individual malignant squamous epithelial cells infiltrating surrounding tissues; intracellular keratin and keratin pearls; cellular atypia (anisocytosis, anisokaryosis, hyperchromatic nuclei, prominent nucleoli, abnormal mitotic figures); intercellular bridges (desmosomes); secondary fibrous stromal reaction, inflammation, ulceration, necrosis, and bacterial colonization.",
+        "images": [
+          "/images/Nasal cavity/case 5 Nasal Squamous Cell Carcinoma.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "nasal-septum",
+    "name": "Nasal Septum",
+    "region": "Median Osteocartilaginous Partition",
+    "image": "/images/nasalseptum.jpg",
+    "summary": "Midline cartilaginous and osseous divider of the nasal passages affected by chronic hypersensitivity granulomas and parasitic larval migration.",
+    "diseases": [
+      {
+        "title": "Enzootic Nasal Granuloma",
+        "species": "Cattle and ruminants.",
+        "pathogens": "Associated with chronic irritation and hypersensitivity; some cases associated with Schistosoma nasalis.",
+        "pathogenesis": [
+          "Chronic irritation or hypersensitivity in the nasal mucosa recruits eosinophils and mononuclear cells.",
+          "Fibroblasts proliferate, leading to the development of multiple granulomatous nodules."
+        ],
+        "macroscopic": "Multiple small or large nodules in the nasal mucosa; cauliflower-like masses may develop; nasal passage may become obstructed.",
+        "microscopic": "Edema of the lamina propria; infiltration of eosinophils, lymphocytes, and plasma cells; fibroblast proliferation; epithelial hyperplasia.",
+        "images": [
+          "/images/Nasal septum/case 1 nasal granuloma.jpg"
+        ]
+      },
+      {
+        "title": "Nasal Myiasis",
+        "species": "Sheep and goats.",
+        "pathogens": "Oestrus ovis (sheep nasal bot fly larva).",
+        "pathogenesis": [
+          "Adult fly deposits larvae around the nostrils; larvae migrate into the nasal cavity, mechanically irritate the mucosa, and provoke intense inflammation.",
+          "Damaged mucosa predisposes the tissue to secondary bacterial infection."
+        ],
+        "macroscopic": "Catarrhal or mucopurulent discharge; congestion and swelling of nasal mucosa; erosions or ulceration; larvae may be found in the nasal cavity.",
+        "microscopic": "Inflammatory cell infiltration (eosinophils and neutrophils); edema and congestion; erosion or ulceration of the epithelium.",
+        "images": [
+          "/images/Nasal septum/case 2 nasal myiasis.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "nasal-turbinates",
+    "name": "Nasal Turbinates (Conchae)",
+    "region": "Intranasal Scroll Structures",
+    "image": "/images/nasalturbinates.jpg",
+    "summary": "Delicate scrolled conchal bones lined by vascular respiratory epithelium, prone to destructive fungal osteolysis.",
+    "diseases": [
+      {
+        "title": "Sinonasal Aspergillosis in Dogs",
+        "species": "Dogs (especially mesaticephalic and dolichocephalic, immunocompetent, young to middle-aged).",
+        "pathogens": "Aspergillus fumigatus (most common); A. flavus, A. niger, and A. nidulans less common.",
+        "pathogenesis": [
+          "Dog inhales fungal spores (conidia) which germinate into hyphae in the nasal cavity and frontal sinus.",
+          "Fungal plaques and toxins (e.g., gliotoxin) impair mucociliary clearance and provoke severe chronic inflammation and necrosis.",
+          "Results in progressive destruction of underlying nasal turbinate bones."
+        ],
+        "macroscopic": "Marked destruction of nasal turbinate bones; gray-white fungal plaques inside nasal cavity or frontal sinus; ulceration and necrosis of nasal mucosa; copious purulent or mucopurulent exudate; depigmentation and ulceration around the nostrils.",
+        "microscopic": "Superficial mucosal fungal plaques (fungus does not invade beneath mucosal epithelium); mucosal ulceration and necrosis with fibrin; lymphoplasmacytic inflammatory infiltration; septate fungal hyphae with acute-angle (~45 deg) branching within necrotic plaques.",
+        "images": [
+          "/images/Nasal turbinates/case 1.jpg",
+          "/images/Nasal turbinates/case 1.1.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "paranasal-sinuses",
+    "name": "Paranasal Sinuses",
+    "region": "Cranial Pneumatic Cavities",
+    "image": "/images/paransalsinsuses.jpg",
+    "summary": "Air-filled cranial cavities communicating with the nasal passages, frequently involved in dental-origin empyema, avian mycoplasmosis, and post-dehorning infections.",
+    "diseases": [
+      {
+        "title": "Equine Paranasal Sinusitis (Primary and Secondary / Dental)",
+        "species": "Horse.",
+        "pathogens": "Primary sinusitis: Streptococcus equi subsp. zooepidemicus; dental secondary sinusitis: anaerobes; non-dental secondary sinusitis: Enterobacteriaceae.",
+        "pathogenesis": [
+          "Primary sinusitis follows an upper respiratory tract infection.",
+          "Secondary sinusitis is more common, typically resulting from periapical or periodontal infection breaching the alveoli of maxillary cheek teeth 08-11."
+        ],
+        "macroscopic": "Unilateral purulent or mucopurulent (or bloody) nasal discharge; ipsilateral lymphadenitis; thickened, hyperemic sinus mucosa; bone remodeling.",
+        "microscopic": "Neutrophilic inflammation, epithelial erosion/hyperplasia, and fibrosis.",
+        "images": [
+          "/images/Paranasal Sinuses/case 1 Equine Paranasal Sinusitis.jpg"
+        ]
+      },
+      {
+        "title": "Infectious Sinusitis (Mycoplasma gallisepticum)",
+        "species": "Turkeys (most severe) and chickens.",
+        "pathogens": "Mycoplasma gallisepticum (interacts with respiratory viruses and E. coli; M. synoviae also involved).",
+        "pathogenesis": [
+          "Attachment to respiratory epithelium via cytadhesins causes ciliostasis and loss of mucociliary clearance.",
+          "Pathology is exacerbated by mixed viral or bacterial infections."
+        ],
+        "macroscopic": "Severe distension of the infraorbital sinus filled with caseous exudate that can distort the face.",
+        "microscopic": "Thickened, hyperplastic, necrotic mucous membranes infiltrated with inflammatory cells; focal lymphoid hyperplasia with germinal center formation in the lamina propria.",
+        "images": [
+          "/images/Paranasal Sinuses/case 2 infectious sinustisis.jpg"
+        ]
+      },
+      {
+        "title": "Frontal Sinusitis After Dehorning",
+        "species": "Cattle.",
+        "pathogens": "Trueperella pyogenes, Pseudomonas sp., and Pasteurella multocida.",
+        "pathogenesis": [
+          "Amputating the horn beyond the point where the horn cavity communicates with the frontal sinus exposes the sinus cavity to environmental bacterial contamination (appearing immediately or months later)."
+        ],
+        "macroscopic": "Sinocentesis yields purulent material; long-standing cases show frontal bone distortion, exophthalmos, and sometimes neurologic signs.",
+        "microscopic": "Suppurative (neutrophilic) sinusitis.",
+        "images": [
+          "/images/Paranasal Sinuses/case 3 Frontal Sinusitis After Dehorning.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "pharynx",
+    "name": "Pharynx",
+    "region": "Shared Respiratory & Alimentary Crossroads",
+    "image": "/images/pharynx.jpg",
+    "summary": "Musculomembranous junction connecting nasal and oral cavities to the larynx and esophagus, prone to pyogranulomas, lymphoid hyperplasia, and congenital clefts.",
+    "diseases": [
+      {
+        "title": "Pharyngeal Actinobacillosis",
+        "species": "Cattle.",
+        "pathogens": "Actinobacillus lignieresii (Gram-negative coccobacillus/rod, normal commensal of ruminant oral, upper respiratory, and GI tracts).",
+        "pathogenesis": [
+          "Coarse, sharp, or abrasive feedstuffs (stemmy forage, straw, twigs) or foreign bodies injure oral/pharyngeal mucosa.",
+          "Bacteria invade deeper tissues or regional lymph nodes (retropharyngeal, submandibular) inducing pyogranulomas."
+        ],
+        "macroscopic": "Thickening of pharyngeal tissues; multiple firm, whitish-to-yellowish nodules/granulomas in pharyngeal wall; abscesses containing thick cheesy or purulent material; mucosal ulceration; pharyngeal lumen narrowing/obstruction.",
+        "microscopic": "Chronic pyogranulomatous inflammation (neutrophils and macrophages); central necrosis with degenerated neutrophils; colonies of small rod/coccobacillary bacteria surrounded by eosinophilic club-shaped Splendore-Hoeppli material; surrounding macrophages, lymphocytes, and fibrovascular proliferation.",
+        "images": [
+          "/images/pharynx/case 1 Pharyngeal actinobacillosis.jpg"
+        ]
+      },
+      {
+        "title": "Pharyngeal (Oropharyngeal) Fungal Plaque / Candidiasis Entry",
+        "species": "Horses, dogs, and cats.",
+        "pathogens": "Aspergillus species (such as A. fumigatus or A. flavus) forming plaques or irritating the pharynx and adjacent guttural pouches.",
+        "pathogenesis": [
+          "Inhalation of environmental fungal spores (contaminated hay or dust) reaches the upper respiratory tract and guttural pouch mucosa."
+        ],
+        "macroscopic": "Whitish fungal growth or localized plaque-like lesions in the palatopharyngeal recess; possible fistula communication between the guttural pouch and dorsal pharyngeal recess.",
+        "microscopic": "Severe chronic suppurative (neutrophilic) and necrotizing inflammation; numerous dichotomously branching fungal hyphae invading tissue (demonstrated with Grocott's methenamine silver stain).",
+        "images": [
+          "/images/pharynx/case 2 Pharyngeal or oropharyngeal candidiasis.jpg"
+        ]
+      },
+      {
+        "title": "Pharyngitis (Including Chronic Follicular Pharyngitis)",
+        "species": "Horse (and domestic animals generally).",
+        "pathogens": "Bacterial: Streptococcus equi subsp. equi (Strangles), S. equi subsp. zooepidemicus, Bacillus anthracis. Viral & Parasitic: EHV-1, EHV-4, equine influenza virus, equine arteritis virus, rhinovirus, adenovirus, Gasterophilus spp. larvae.",
+        "pathogenesis": [
+          "Viral epithelial destruction or mechanical trauma causes hyperemia, vascular permeability, and submucosal edema.",
+          "Pharyngeal swelling and regional lymphadenopathy cause airway narrowing, dysphagia, and nasal regurgitation; severe bacterial cases extend into pharyngeal phlegmon, retropharyngeal abscesses, or aspiration pneumonia; persistent antigenic stimulation in young horses (<3 years) causes MALT hyperplasia."
+        ],
+        "macroscopic": "Acute catarrhal: diffuse mucosal erythema, edema, thickened glistening soft palate/pharynx with mucoid/mucopurulent exudate. Ulcerative/fibrinonecrotic: focal-to-coalescing ulcers with yellow-gray pseudomembranes. Phlegmon/abscess: hemorrhagic/edematous pharyngeal thickening releasing foul serosanguinous fluid, gas, or pus. Chronic follicular: 1-5 mm glistening red or firm white nodules on dorsal pharynx; enlarged/abscessed regional lymph nodes and secondary cranioventral aspiration bronchopneumonia.",
+        "microscopic": "Epithelial degeneration, hydropic swelling, necrosis, erosion/ulceration (intranuclear inclusions in herpesviruses; intracytoplasmic/intranuclear in distemper); submucosal congestion, edema, fibrin, hemorrhage; neutrophilic or lymphoplasmacytic/macrophage infiltrate (broad coagulative necrosis bordered by 'oat cells' and filamentous bacteria in F. necrophorum); expanded submucosal lymphoid follicles with active germinal centers in chronic follicular form.",
+        "images": [
+          "/images/pharynx/case 3 Pharyngitis.jpg"
+        ]
+      },
+      {
+        "title": "Cleft Palate (Palatoschisis)",
+        "species": "Companion animals (dogs, especially brachycephalic breeds, Beagles, Cocker Spaniels, Dachshunds; cats, notably Siamese) and livestock/large animals (cattle, sheep, goats, pigs, horses, camelids).",
+        "pathogens": "Congenital/developmental defect (genetic mutations, teratogens, alkaloid toxins like anagyrine or coniine) or maternal in-utero viral infections (Canine Distemper Virus, BVDV, Border Disease Virus, Bluetongue Virus).",
+        "pathogenesis": [
+          "Disruption of neural crest migration, mesenchymal proliferation, palatal shelf elevation (e.g., tongue interference), or medial edge epithelial apoptosis prevents midline fusion of lateral palatine processes.",
+          "Open oronasal communication prevents nursing negative pressure and allows milk/ingesta aspiration into nasal passages and lungs."
+        ],
+        "macroscopic": "Linear, oval, or triangular midline (or unilateral/bilateral) fissure in hard and/or soft palate exposing nasal septum and turbinates; milk/mucus/feed draining from nares; mucopurulent rhinitis; cranioventral aspiration bronchopneumonia; emaciation/stunted growth; possible concurrent cleft lip, hydrocephalus, or arthrogryposis.",
+        "microscopic": "Cleft margins lined by mature stratified squamous epithelium (oral) transitioning to pseudostratified ciliated columnar epithelium (nasal) over fibrovascular tissue without acute trauma; chronic-active suppurative/lymphoplasmacytic rhinitis with plant fibers/foreign debris; acute-to-chronic suppurative/necrotizing aspiration bronchopneumonia containing lipid droplets or squamous cells.",
+        "images": [
+          "/images/pharynx/case 4 Cleft Palate.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "guttural-pouches",
+    "name": "Guttural Pouches",
+    "region": "Equine Auditory Tube Diverticula",
+    "image": "/images/guluturalpouches.jpg",
+    "summary": "Paired air-filled ventral diverticula of the Eustachian tubes unique to equids, positioned adjacent to vital cranial nerves and the internal carotid artery.",
+    "diseases": [
+      {
+        "title": "Guttural Pouch Empyema",
+        "species": "Mainly horses, especially young horses.",
+        "pathogens": "Streptococcus equi subsp. equi (common cause); occasionally other bacteria.",
+        "pathogenesis": [
+          "Bacterial infection causes suppurative inflammation of the guttural pouch mucosa.",
+          "Pus accumulates inside the pouch; chronic dehydration of exudate leads to inspissated masses (chondroids)."
+        ],
+        "macroscopic": "Accumulation of thick yellow or creamy pus; thickened and inflamed pouch lining; formation of firm chondroids in chronic cases.",
+        "microscopic": "Neutrophilic infiltration; necrotic debris and purulent exudate; chronic inflammation with fibrous tissue formation.",
+        "images": [
+          "/images/guttural pouches/case 1 Guttural Pouch Empyema.jpg"
+        ]
+      },
+      {
+        "title": "Guttural Pouch Mycosis",
+        "species": "Horses.",
+        "pathogens": "Mainly Aspergillus species, especially Aspergillus fumigatus.",
+        "pathogenesis": [
+          "Fungal infection colonizes the pouch lining, forming necrotic diphtheritic plaques on the mucosa.",
+          "Invasive hyphae erode adjacent blood vessels (especially the internal carotid artery), causing severe and sometimes fatal epistaxis."
+        ],
+        "macroscopic": "Yellow, gray, or brown fungal plaques; ulceration and necrosis of the pouch lining; erosion of nearby blood vessels.",
+        "microscopic": "Fungal hyphae within necrotic tissue; necrotizing inflammation; vascular wall damage and thrombosis.",
+        "images": [
+          "/images/guttural pouches/case 2 Guttural Pouch Mycosis.png"
+        ]
+      },
+      {
+        "title": "Guttural Pouch Tympany",
+        "species": "Horses, mainly foals (more common in fillies than colts; birth to 1.5 years).",
+        "pathogens": "Non-infectious (associated with a congenital abnormality of the pharyngeal pouch opening).",
+        "pathogenesis": [
+          "Anatomical abnormality of the pharyngeal opening creates a one-way valve.",
+          "Air enters the guttural pouch during swallowing but cannot escape, causing marked non-painful distension."
+        ],
+        "macroscopic": "Excessive air accumulation inside the pouch; marked distension of one or both pouches; swelling in the parotid region.",
+        "microscopic": "No characteristic primary microscopic lesions; secondary inflammatory changes and empyema may occur in complicated cases.",
+        "images": [
+          "/images/guttural pouches/case 3 .Guttural Pouch Tympany.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "soft-palate",
+    "name": "Soft Palate",
+    "region": "Musculomucosal Velum",
+    "image": "/images/softpalate.jpg",
+    "summary": "Mobile fibromuscular partition separating the nasopharynx from the oropharynx during swallowing and respiration.",
+    "diseases": [
+      {
+        "title": "Necrotic Palatitis (Palatal Necrobacillosis)",
+        "species": "Cattle, sheep, goats.",
+        "pathogens": "Fusobacterium necrophorum.",
+        "pathogenesis": [
+          "Minor mucosal trauma or irritation on the soft palate creates anaerobic conditions where F. necrophorum multiplies.",
+          "Leukotoxin and endotoxins damage blood vessels, causing local thrombosis, ischemia, and coagulative tissue death."
+        ],
+        "macroscopic": "Focal or spreading yellowish-gray to brownish diphtheritic plaques over ulcers on the soft palate, with a foul odor and surrounding redness and swelling.",
+        "microscopic": "Coagulative necrosis of epithelium and submucosa with a rim of degenerate neutrophils, fibrinopurulent exudate, filamentous bacterial clumps, and thrombosed submucosal vessels.",
+        "images": [
+          "/images/soft palate/case 1 necroctic palatitis.jpg"
+        ]
+      },
+      {
+        "title": "Ulcerative Palatitis (FCV-associated)",
+        "species": "Cats.",
+        "pathogens": "Feline Calicivirus (FCV).",
+        "pathogenesis": [
+          "Virus infects epithelial cells of the soft palate and oral mucosa, replicates, and causes cell damage and ballooning degeneration.",
+          "Cells rupture and slough off, leaving raw erosions and ulcers prone to secondary bacterial infection."
+        ],
+        "macroscopic": "Red erosions and shallow-to-deep ulcers on the soft palate and adjacent folds, often with mild mucosal swelling and mucoid or mucopurulent discharge.",
+        "microscopic": "Loss of stratified squamous epithelium over ulcerated areas, ballooning degeneration in adjacent intact epithelial cells, and mixed infiltration of lymphocytes, plasma cells, and neutrophils in the lamina propria and submucosa.",
+        "images": [
+          "/images/soft palate/case 2 Ulcerative Palatitis.jpg"
+        ]
+      },
+      {
+        "title": "Cleft Soft Palate (Palatoschisis)",
+        "species": "Dogs, cats, horses.",
+        "pathogens": "Non-infectious (congenital/developmental defect; hereditary or linked to gestation factors such as teratogens or nutritional imbalances).",
+        "pathogenesis": [
+          "Lateral palatine processes fail to fuse properly along the midline during embryonic development, leaving an open gap between the oral cavity and nasopharynx."
+        ],
+        "macroscopic": "Midline cleft splitting the soft palate into left and right parts with direct oral-nasal communication, sometimes with thickened or rolled edges and secondary irritation or food debris.",
+        "microscopic": "Normal soft palate layers (oral stratified squamous epithelium, nasal ciliated pseudostratified epithelium, glands, and muscle) interrupted at the cleft gap, with chronic inflammatory cells and mild fibrosis along the margins.",
+        "images": [
+          "/images/soft palate/case 3 Cleft Soft Palate.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "larynx",
+    "name": "Larynx",
+    "region": "Cartilaginous Airway Valve",
+    "image": "/images/larynx.jpg",
+    "summary": "Cartilaginous valve guarding the lower respiratory tract, affected by acute viral hemorrhages, necrobacillosis, chondritis, and parasitic cysts.",
+    "diseases": [
+      {
+        "title": "Infectious Laryngotracheitis (ILT)",
+        "species": "Chicken, pheasant (most common in adult laying hens and breeders).",
+        "pathogens": "Gallid herpesvirus 1 (GaHV-1 / ILTV; Alphaherpesvirus).",
+        "pathogenesis": [
+          "Spreads via direct contact, fomites, and airborne droplets (incubation 6-12 days); replicates in laryngeal and tracheal epithelium causing severe necrosis.",
+          "Establishes latency in trigeminal ganglion with stress-induced reactivation. Clinical signs: gasping, coughing, expectoration of bloody mucus; controlled via CEO/TCO eye-drop vaccines."
+        ],
+        "macroscopic": "Severe laryngeal and tracheal congestion and hemorrhage; bloody mucus, blood clots, caseous exudate, and fibrinous plugs obstructing the airway and causing suffocation.",
+        "microscopic": "Epithelial necrosis, syncytial cell formation, eosinophilic intranuclear inclusion bodies (seen early in days 1-5 before epithelial sloughing), mononuclear infiltration, and submucosal hemorrhage.",
+        "images": [
+          "/images/larynx/case 1 Infectious Laryngotracheitis.jpg"
+        ]
+      },
+      {
+        "title": "Diphtheritic Fowl Pox (Wet Pox)",
+        "species": "Chicken, duck, turkey, pigeon.",
+        "pathogens": "Avipoxvirus (DNA virus; transmitted by mosquitoes and biting insects).",
+        "pathogenesis": [
+          "Enters through mucosal abrasions and replicates in epithelial cells causing hyperplasia and ballooning degeneration.",
+          "Progresses to necrosis and adherent diphtheritic membrane formation causing dyspnea and airway obstruction."
+        ],
+        "macroscopic": "Thick, firmly adherent yellow-white diphtheritic membrane on larynx, pharynx, and mouth that leaves a bleeding ulcer when removed and can completely occlude the larynx.",
+        "microscopic": "Marked epithelial hyperplasia, necrosis, ulceration, and large eosinophilic intracytoplasmic inclusion bodies (Bollinger bodies; pathognomonic).",
+        "images": [
+          "/images/larynx/case 2 Diphtheritic Fowl Pox.jpg"
+        ]
+      },
+      {
+        "title": "Velogenic Newcastle Disease",
+        "species": "Chicken, duck, pigeon, turkey.",
+        "pathogens": "Avian orthoavulavirus 1 (NDV - Velogenic strain; multi-basic F-protein cleavage site).",
+        "pathogenesis": [
+          "Replicates in respiratory mucosa and spreads via viremia to visceral organs and lymphoid tissues.",
+          "Causes systemic vascular damage, lymphoid necrosis, severe immunosuppression, respiratory distress, and nervous signs."
+        ],
+        "macroscopic": "Petechial hemorrhages and congestion in larynx and trachea; hemorrhagic proventricular papillae; button ulcers in intestine; hemorrhages in cecal tonsils and spleen.",
+        "microscopic": "Epithelial necrosis, edema, hemorrhage, lymphocytic infiltration; lymphoid depletion/necrosis in spleen, bursa, and cecal tonsils; non-suppurative encephalitis with perivascular cuffing in brain.",
+        "images": [
+          "/images/larynx/case 3 Velogenic Newcastle Disease.jpg"
+        ]
+      },
+      {
+        "title": "Necrotic Laryngitis / Epiglottitis (Calf Diphtheria)",
+        "species": "Cattle (especially calves 2-6 months and young feedlot calves), sheep, and occasionally pigs.",
+        "pathogens": "Fusobacterium necrophorum (often with Trueperella / Arcanobacterium pyogenes).",
+        "pathogenesis": [
+          "Coarse feed or viral mucosal trauma allows F. necrophorum to invade; leukotoxin and exotoxins kill neutrophils and induce vascular thrombosis and ischemic coagulative necrosis.",
+          "Hematogenous spread can cause metastatic lung and liver abscesses."
+        ],
+        "macroscopic": "Swollen, hyperemic larynx/epiglottis covered by a thick, adherent, foul-smelling yellow-gray fibrinonecrotic (diphtheritic) plaque/pseudomembrane leaving deep hemorrhagic ulcers upon removal; narrowed laryngeal lumen; possible cartilage involvement.",
+        "microscopic": "Extensive coagulative (and liquefactive) mucosal necrosis bordered by dense zones of degenerate neutrophils ('oat-shaped' cells), fibrin, vascular thrombosis, and filamentous bacterial colonies; granulation tissue and fibrosis in chronic cases.",
+        "images": [
+          "/images/larynx/case 4 Necrotic Laryngitis Calf Diphtheria.jpg"
+        ]
+      },
+      {
+        "title": "Canine Infectious Laryngotracheitis (Kennel Cough)",
+        "species": "Dog, cat.",
+        "pathogens": "Bordetella bronchiseptica, Canine parainfluenza virus, Canine adenovirus 2.",
+        "pathogenesis": [
+          "Viruses damage respiratory epithelium and Bordetella tracheal cytotoxin paralyzes cilia, destroying mucociliary clearance and allowing bacterial colonization and prolonged airway inflammation."
+        ],
+        "macroscopic": "Mild congestion of larynx and trachea, increased mucus/mucopurulent exudate, and enlarged bronchial lymph nodes.",
+        "microscopic": "Loss of cilia, epithelial hyperplasia, submucosal edema, and mononuclear and neutrophilic infiltration in the lamina propria.",
+        "images": [
+          "/images/larynx/case 5 Canine Infectious Laryngotracheitis Kennel Cough.jpg"
+        ]
+      },
+      {
+        "title": "Laryngeal / Epiglottic Chondritis (Arytenoid Chondritis)",
+        "species": "Horses, sheep (especially Texel and Suffolk), and cattle.",
+        "pathogens": "Pyogenic bacteria including Trueperella pyogenes, Streptococcus spp., and Staphylococcus aureus.",
+        "pathogenesis": [
+          "Trauma or minor mucosal injury from dry/coarse feed allows pyogenic bacteria to reach the perichondrium and underlying cartilage, causing suppurative inflammation, abscessation, and ischemic necrosis of avascular cartilage."
+        ],
+        "macroscopic": "Asymmetric, firm enlargement of arytenoid cartilage or epiglottis narrowing the airway; mucosal ulceration or fistulous tracts draining thick yellowish-green pus; fragmented cartilage and encapsulated abscesses on cut section.",
+        "microscopic": "Suppurative abscesses (dense neutrophils and bacterial colonies), chondrocyte degeneration and chondronecrosis (empty lacunae and cartilage lysis), pyogranulomatous inflammation, and a thick fibrous capsule in chronic lesions.",
+        "images": [
+          "/images/larynx/case 6 Necrotic Laryngitis.jpg"
+        ]
+      },
+      {
+        "title": "Laryngeal Besnoitiosis",
+        "species": "Cattle, horses, donkeys, and goats.",
+        "pathogens": "Besnoitia spp.",
+        "pathogenesis": [
+          "The protozoan parasite forms thick-walled tissue cysts within laryngeal mucosal tissues, producing nodular lesions that interfere with normal airflow."
+        ],
+        "macroscopic": "Small, pale, rounded nodules on the laryngeal mucosa that may protrude into the laryngeal lumen.",
+        "microscopic": "Thick-walled parasitic tissue cysts containing numerous bradyzoites; possible epithelial hyperplasia and mild inflammatory reaction.",
+        "images": [
+          "/images/larynx/case 7 Laryngeal Besnoitiosis.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "epiglottis",
+    "name": "Epiglottis",
+    "region": "Rostral Laryngeal Cartilage",
+    "image": "/images/epiglottis.jpg",
+    "summary": "Leaf-shaped elastic cartilage protecting the glottis during deglutition, notably susceptible to mucosal fold entrapment in athletic horses.",
+    "diseases": [
+      {
+        "title": "Epiglottic Entrapment",
+        "species": "Horses (especially racehorses).",
+        "pathogens": "Non-infectious (mechanical/anatomical), with secondary opportunistic bacteria (Streptococcus spp.).",
+        "pathogenesis": [
+          "Loose aryepiglottic folds fold upward and envelop the epiglottis (often associated with epiglottic hypoplasia).",
+          "Friction during respiration and swallowing causes pressure necrosis, ulceration, and secondary bacterial infection."
+        ],
+        "macroscopic": "Serrated edges of the epiglottis are hidden under a thickened, edematous mucosal fold with linear dorsal ulcerations and chronic fibrous scarring.",
+        "microscopic": "Focal mucosal ulceration, submucosal edema, congestion, mixed inflammatory cell infiltration (neutrophils and lymphocytes), and granulation tissue/fibrosis in chronic cases.",
+        "images": [
+          "/images/epiglottis/Epiglottic Entrapment.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "trachea",
+    "name": "Trachea",
+    "region": "Lower Conducting Airway",
+    "image": "/images/trachea.jpg",
+    "summary": "Cartilage-ringed airway conduit connecting the larynx to the bronchi, affected by infectious tracheitis, cartilage collapse, stenosis, hypoplasia, and neoplasia.",
+    "diseases": [
+      {
+        "title": "Tracheitis (Inflammation of the Trachea)",
+        "species": "Dogs (Kennel Cough); Cats (Feline respiratory disease complex); Horses (Equine infectious respiratory diseases); Cattle (IBR); Poultry/Chickens (ILT).",
+        "pathogens": "Viral: CPIV, CAV-2 (dogs); FHV-1, FCV (cats); EIV, EHV-1, EHV-4 (horses); BoHV-1 (cattle); GaHV-1/ILTV (poultry). Bacterial: B. bronchiseptica, Streptococcus spp., P. aeruginosa, E. coli (dogs); Mycoplasma spp. (cats); S. equi subsp. zooepidemicus (horses); Mannheimia haemolytica (cattle).",
+        "pathogenesis": [
+          "Respiratory viral replication and bacterial attachment damage ciliated epithelium and impair mucociliary clearance.",
+          "Results in mucus accumulation, inflammation, coughing, and predisposition to secondary bacterial bronchopneumonia (latency in sensory ganglia occurs with FHV-1 and ILTV)."
+        ],
+        "macroscopic": "Mucosal redness, congestion, swelling, and hemorrhage; luminal mucus and inflammatory exudate; mucosal erosion, ulceration, and necrosis; obstructive fibrinonecrotic membranes in severe cases (notably avian ILT).",
+        "microscopic": "Epithelial degeneration, necrosis, and desquamation; mucosal and submucosal inflammatory infiltration; vascular congestion and edema; intranuclear inclusion bodies in herpesviruses (FHV-1, BoHV-1, ILTV) and multinucleated syncytial cells in ILT.",
+        "images": [
+          "/images/trachea/case 1 Tracheitis.jpg"
+        ]
+      },
+      {
+        "title": "Tracheomalacia",
+        "species": "Dogs (especially toy/small breeds) and domestic mammals.",
+        "pathogens": "Non-infectious (congenital or acquired weakness of tracheal cartilage, degeneration of cartilage matrix, loss of normal ring rigidity, and increased laxity of dorsal tracheal membrane).",
+        "pathogenesis": [
+          "Cartilage degeneration leads to loss of ring rigidity; the flaccid dorsal tracheal membrane protrudes into the lumen.",
+          "Tracheal rings flatten and lumen narrows, causing dynamic airflow obstruction, coughing, and respiratory distress."
+        ],
+        "macroscopic": "Dorsoventral flattening of the trachea; widening and sagging of the dorsal tracheal membrane.",
+        "microscopic": "Chondromalacia (degenerative softening and hypocellularity of the hyaline cartilage rings).",
+        "images": [
+          "/images/trachea/case 2 Tracheomalacia.jpg"
+        ]
+      },
+      {
+        "title": "Tracheal Stenosis in Animals",
+        "species": "Bovine (Bos taurus), Equine (Equus caballus), Canine (Canis lupus familiaris), Rabbit (Oryctolagus cuniculus - experimental).",
+        "pathogens": "Primarily non-infectious (mechanical trauma, prolonged endotracheal intubation, excessive cuff pressure, inflammation, granulation tissue, and fibrosis); secondary bacterial/viral infections may contribute.",
+        "pathogenesis": [
+          "Initial mucosal trauma/pressure induces ischemia and epithelial necrosis.",
+          "Mucosal/submucosal inflammation triggers granulation tissue proliferation, excessive collagen deposition, and scar contracture resulting in tracheal wall thickening and lumen narrowing."
+        ],
+        "macroscopic": "Narrowing of tracheal lumen; thickening and swelling of tracheal wall; mucosal congestion and hemorrhage; granulation tissue and fibrous scar contracture; cartilage damage/collapse in severe cases. (In cattle, Honker Syndrome presents with severe edema and hemorrhage of the dorsal tracheal mucosa and submucosa narrowing the airway.)",
+        "microscopic": "Degeneration, necrosis, and loss of respiratory epithelium; inflammatory infiltration; submucosal edema and congestion; fibroblast proliferation and neovascularization (granulation tissue); excessive collagen deposition and fibrosis; cartilage degeneration/necrosis in severe cases.",
+        "images": [
+          "/images/trachea/case 3 Tracheal Stenosis in Animals.jpg"
+        ]
+      },
+      {
+        "title": "Tracheal Hypoplasia",
+        "species": "Dogs (especially brachycephalic breeds), cattle, poultry.",
+        "pathogens": "Congenital small rigid cartilage rings; secondary/associated irritants & pathogens include ILTV, FWPV (poultry); CPIV, CAV-2, CDV (dogs); BoHV-1 (cattle); B. bronchiseptica, Mycoplasma spp.; Syngamus trachea (poultry), Oslerus osleri (dogs - nodules at tracheal bifurcation).",
+        "pathogenesis": [
+          "Congenital developmental narrowing of hyaline cartilage rings, compounded by persistent irritation or infection causing epithelial cell injury, basal epithelial proliferation, and mucosal hyperplasia that further narrow the lumen."
+        ],
+        "macroscopic": "Uniformly narrowed tracheal diameter; abnormal mucosal thickening; raised submucosal nodules or polypoid masses protruding into the airway lumen in parasitic/infectious cases.",
+        "microscopic": "Abnormally small, rigid hyaline cartilage rings; closely apposed or overlapping dorsal ends of cartilage rings; severely narrowed, plicated, or absent dorsal tracheal membrane.",
+        "images": [
+          "/images/trachea/case 4 Tracheal Hypoplasia.jpg"
+        ]
+      },
+      {
+        "title": "Tracheal Tumors",
+        "species": "Dogs, cats, and domestic animals.",
+        "pathogens": "Non-infectious (genetic mutations, abnormal cell growth, and unknown factors).",
+        "pathogenesis": [
+          "Benign (Osteochondroma, Chondroma) or malignant (Chondrosarcoma, Squamous Cell Carcinoma, Adenocarcinoma, Lymphoma, Plasma Cell Tumor) growths progressively obstruct the tracheal lumen causing dyspnea, stridor, and exercise intolerance."
+        ],
+        "macroscopic": "Solitary or multiple intraluminal or intramural masses narrowing the airway; diagnosed via radiography, CT, tracheoscopy, and histopathology.",
+        "microscopic": "Histologic architecture varies by tumor lineage (neoplastic chondrocytes/osteoid in chondroma/osteochondroma/chondrosarcoma; invasive keratinizing squamous nests in SCC; glandular acini in adenocarcinoma; sheets of neoplastic lymphocytes or plasma cells).",
+        "images": [
+          "/images/trachea/case 5 Tracheal Tumors.jpg"
+        ]
+      }
+    ]
+  }
+]
