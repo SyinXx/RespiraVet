@@ -1,0 +1,56 @@
+/* Color palette derived directly from Faculty of Veterinary Medicine main-logo.jpg */
+:root {
+  --brand-forest: #0F5132;
+  --brand-forest-dark: #093621;
+  --brand-forest-light: #196F46;
+  --brand-sage: #69A286;
+  --brand-sage-soft: #DCEBE3;
+  --brand-sage-muted: #9DC2B0;
+  --brand-coral: #E04F33;
+  --brand-coral-hover: #C63E23;
+  --brand-coral-soft: #FCEAE6;
+
+  --bg-canvas: #F5F9F7;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #EDF5F1;
+
+  --text-primary: #102A1E;
+  --text-secondary: #3E5B4D;
+  --text-muted: #688577;
+  --text-inverse: #FFFFFF;
+
+  --border-subtle: rgba(15, 81, 50, 0.12);
+  --border-strong: rgba(15, 81, 50, 0.28);
+
+  --shadow-sm: 0 4px 14px rgba(15, 81, 50, 0.06);
+  --shadow-md: 0 12px 30px rgba(15, 81, 50, 0.11);
+  --shadow-lg: 0 22px 50px rgba(9, 54, 33, 0.16);
+  --shadow-coral: 0 10px 25px rgba(224, 79, 51, 0.28);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+  --font-display: Georgia, 'Times New Roman', serif;
+}
+
+
+/* Side-by-Side Layout Tokens for Intro Page & 3D Ring */
+:root {
+  --sage-canvas: #A3C1AF;
+  --topbar-cream: #F6F7F5;
+  --card-cream: #F7F4ED;
+  --teal-btn: #117A74;
+  --teal-btn-hover: #0C615C;
+  --teal-headline: #167E76;
+  --peach-bg: #FCF1E8;
+  --peach-border: #E58C5A;
+  --orange-solid: #CC6B34;
+  --orange-solid-hover: #B45A26;
+  --dark-stage-bg: #082326;
+  --dark-card-bg: #0D2F33;
+  --text-ink: #0E2324;
+  --text-sage-body: #3E574E;
+}
