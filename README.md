@@ -1,14 +1,51 @@
 # RepraVet
 
-An interactive web application for exploring veterinary respiratory anatomy and pathology across animal species[cite: 1].
+## Simple Folder Structure (No `assets` Subfolders)
 
-## Features
-- **Introductory Landing Page:** Welcoming entry view introducing the platform (`introPage.html`)[cite: 1].
-- **Interactive Organ Orbit Ring:** Browse 11 respiratory organs in a dynamic orbital layout with pause-on-hover and direct navigation[cite: 1].
-- **Detailed Pathology & Case Views:** Inspect organ details and individual cases covering species, pathogens, pathogenesis, macroscopic lesions, and microscopic lesions (`organ.html` & `organs.json`)[cite: 1].
-- **REST API Endpoints:** Serves organ collections and individual organ records by slug or ID (`/api/organs`, `/api/organs/:slug`).
+```text
+RepraVet/
+├── server.js
+├── package.json
+├── data/
+│   └── organs.json
+└── public/
+    ├── introPage.html
+    ├── index.html
+    ├── organ.html
+    ├── css/
+    │   ├── reset.css
+    │   ├── theme.css
+    │   ├── animations.css
+    │   ├── intro.css
+    │   ├── orbit-ring.css
+    │   └── organ-detail.css
+    ├── js/
+    │   ├── api-client.js
+    │   ├── intro.js
+    │   ├── orbit-ring.js
+    │   └── organ-detail.js
+    └── images/                  <-- Drop ALL your images right here!
+        ├── main.png
+        ├── main-logo.jpg
+        ├── uni-logo.jpg
+        ├── nostrils.jpg
+        ├── nasal cavity.jpg
+        ├── nasal septum.jpg
+        ├── nasal turbinates.jpg
+        ├── paranasal sinuses.jpg
+        ├── pharynx.jpg
+        ├── epiglottis.jpg
+        ├── trachea.jpg
+        ├── guttural-pouches.svg
+        ├── soft-palate.svg
+        └── larynx.svg
+```
 
-## Tech Stack
-- **Backend:** Node.js, Express
-- **Frontend:** HTML5, CSS3, Vanilla JavaScript
-- **Data:** JSON (`data/organs.json`) & case image assets[cite: 1]
+## How to Run
+1. Copy your image files directly into `RepraVet/public/images/` (using your exact original filenames—spaces like `nasal cavity.jpg` work automatically!).
+2. Open a terminal inside `RepraVet`:
+   ```bash
+   npm install
+   npm start
+   ```
+3. Visit `http://localhost:3000/` in your browser.
