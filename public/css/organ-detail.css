@@ -6,7 +6,7 @@
 }
 
 .detail-header {
-  background: var(--brand-forest);
+  background: #ffffff;
   color: var(--brand-forest-dark);
   padding: 1.2rem 2rem;
   box-shadow: var(--shadow-md);
