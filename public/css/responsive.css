@@ -1,0 +1,219 @@
+/* =========================================================
+  responsive.css  -  Mobile / tablet fixes for RespiraVet
+  Loaded LAST on every page so it can override the desktop CSS.
+  ========================================================= */
+
+/* ---- Logos must never be squashed by flexbox ---- */
+.rv-brand img,
+.detail-brand img {
+  flex-shrink: 0;
+}
+.rv-brand,
+.detail-brand {
+  min-width: 0;
+}
+.rv-brand span {
+  white-space: nowrap;
+}
+
+/* ---- Buttons: keep text on one line, never turn into giant circles ---- */
+.rv-pill-teal,
+.rv-pill-peach,
+.rv-btn-intro,
+.rv-btn-orange,
+.btn-nav-outline,
+.btn-nav-coral,
+.info-cta-btn {
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* ---- 3D ring: let a horizontal swipe reach our JS instead of the browser ---- */
+.cylinder-scene {
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.cylinder-spinner,
+.cylinder-card {
+  backface-visibility: visible;
+  will-change: transform;
+}
+/* Safari clips 3D children badly with overflow+radius unless isolated */
+.ring-stage-box {
+  isolation: isolate;
+  mask-image: -webkit-radial-gradient(white, black);
+}
+
+/* Long words must wrap instead of pushing the page wider than the screen */
+.pathology-text,
+.pathogenesis-steps li,
+.disease-title,
+.info-desc,
+.organ-hero-summary {
+  overflow-wrap: anywhere;
+}
+
+/* =================== Tablet & phone  (<= 860px) =================== */
+@media (max-width: 860px) {
+  /* Top bar: stack brand row + buttons row instead of squeezing everything */
+  .rv-topbar {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 0.7rem 1rem;
+    row-gap: 0.6rem;
+  }
+  .rv-top-actions {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .rv-pill-teal,
+  .rv-pill-peach,
+  .rv-btn-intro,
+  .rv-btn-orange {
+    flex: 1 1 auto;
+    font-size: 0.82rem;
+    padding: 0.6rem 1rem;
+  }
+
+  /* Intro page */
+  .rv-intro-main {
+    padding: 1.5rem 1rem 2rem;
+  }
+  .rv-hero-title {
+    font-size: clamp(2rem, 9vw, 2.8rem);
+  }
+  .rv-hero-subtext {
+    font-size: 0.96rem;
+  }
+  .rv-hero-buttons .rv-pill-lg {
+    flex: 1 1 auto;
+  }
+  .rv-overview-box {
+    max-width: 100%;
+    padding: 1.6rem 1.2rem 1.8rem;
+  }
+  .rv-overview-photo-box {
+    width: min(225px, 70vw);
+    height: min(225px, 70vw);
+  }
+
+  /* Organ ring page */
+  .ring-main-wrapper {
+    padding: 1rem;
+  }
+  .ring-stage-box {
+    padding: 1rem 0.75rem 1rem;
+  }
+  .ring-top-pill {
+    max-width: 100%;
+    gap: 0.6rem;
+    padding: 0.35rem 1rem 0.35rem 0.4rem;
+  }
+  .ring-pill-label {
+    font-size: 0.64rem;
+    letter-spacing: 0.08em;
+    line-height: 1.3;
+  }
+  .organ-info-card {
+    padding: 1.5rem 1.25rem;
+  }
+  .info-title {
+    font-size: 1.55rem;
+  }
+  .info-cta-btn {
+    width: 100%;
+    white-space: normal;
+  }
+}
+
+/* =================== Phones  (<= 600px) =================== */
+@media (max-width: 600px) {
+  /* Organ detail page header */
+  .detail-header {
+    padding: 0.8rem 1rem;
+  }
+  .detail-header-inner {
+    gap: 0.7rem;
+  }
+  .detail-brand {
+    gap: 0.6rem;
+    flex-wrap: nowrap;
+    width: 100%;
+  }
+  .detail-brand > div {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 0.95rem;
+    line-height: 1.25;
+  }
+  .detail-brand > div > div {
+    display: none; /* long faculty subtitle - no room on phones */
+  }
+  .detail-brand img {
+    width: 40px;
+    height: 40px;
+  }
+  .detail-brand img[alt*="University"] {
+    width: auto;
+    height: 30px !important;
+    border-radius: 6px;
+  }
+  .detail-nav-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .btn-nav-outline,
+  .btn-nav-coral {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .detail-container {
+    padding: 1rem;
+  }
+  .organ-hero-card {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .organ-hero-img-wrap img {
+    height: 190px;
+  }
+  .disease-card {
+    padding: 1.1rem;
+  }
+  .disease-card-header {
+    flex-wrap: wrap;
+  }
+  .disease-title {
+    font-size: 1.12rem;
+  }
+  .pathology-block {
+    padding: 0.85rem 0.9rem;
+  }
+  .disease-side-photo-col img {
+    height: auto;
+    max-height: 260px;
+  }
+}
+
+/* Very small phones: shrink the ring stage a bit so nothing is cut off */
+@media (max-width: 400px) {
+  .ring-stage-box {
+    height: 450px;
+  }
+  .cylinder-scene {
+    height: 320px;
+  }
+  .rv-hero-title {
+    font-size: 2rem;
+  }
+}
+
+/* Hover styles must not "stick" after a tap on touch screens */
+@media (hover: none) {
+  .cylinder-card:hover { border-color: rgba(92, 168, 160, 0.26); }
+  .cylinder-card.is-front:hover { border-color: #D97E48; }
+  .disease-card:hover { transform: none; }
+}
