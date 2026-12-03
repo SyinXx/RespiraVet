@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>RespiraVet | 11-Organ Ring</title>
+  <link rel="stylesheet" href="/css/reset.css" />
+  <link rel="stylesheet" href="/css/theme.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/orbit-ring.css" />
+  <link rel="stylesheet" href="/css/responsive.css" />
+  <link rel="icon" type="image/png" href="/images/main-logo.png" />
+</head>
+<body class="ring-page">
+  <header class="rv-topbar">
+    <a href="/introPage.html" class="rv-brand">
+      <img src="/images/main-logo.png" alt="Faculty of Veterinary Medicine Logo" style="width:36px;height:36px;border-radius:50%;object-fit:cover;" />
+      <span>RespiraVet</span>
+      <img src="/images/uni-logo.png" alt="Egyptian Chinese University Logo" style="height:28px;width:auto;object-fit:contain;border-radius:5px;" />
+    </a>
+
+    <div class="rv-top-actions">
+      <a href="/introPage.html" class="rv-btn-intro">Intro Page</a>
+      <a id="topActiveOrganLink" href="/organ.html?organ=nostrils" class="rv-btn-orange">Nostrils Pathology</a>
+    </div>
+  </header>
+
+  <main class="ring-main-wrapper">
+    <div class="ring-side-by-side">
+      <section class="ring-stage-box" aria-label="11-Organ 3D Ring">
+        <div class="ring-top-pill">
+          <div class="ring-pill-avatar">
+            <img src="/images/main.png" onerror="if(!this.dataset.f1){this.dataset.f1=1;this.src='/images/main.jpg';}else{this.src='/images/main.svg';}" alt="Central Pathogen" />
+          </div>
+          <span class="ring-pill-label">CENTRAL PATHOGEN &bull; 11-ORGAN RING</span>
+        </div>
+
+        <div id="cylinderScene" class="cylinder-scene">
+          <div id="cylinderSpinner" class="cylinder-spinner"></div>
+        </div>
+
+        <div class="ring-bottom-nav">
+          <button id="prevOrganBtn" type="button" class="ring-arrow-btn" aria-label="Previous organ">&lt;</button>
+          <span id="ringCounterText" class="ring-counter">01 / 11</span>
+          <button id="nextOrganBtn" type="button" class="ring-arrow-btn" aria-label="Next organ">&gt;</button>
+        </div>
+      </section>
+
+      <aside class="organ-info-card" aria-live="polite">
+        <div id="summaryOrganIndex" class="info-kicker">ORGAN 1 OF 11</div>
+        <h1 id="summaryOrganTitle" class="info-title">Nostrils (Nares)</h1>
+        <p id="summaryOrganDesc" class="info-desc">
+          External paired openings of the respiratory tract susceptible to infectious, viral, and traumatic mucosal lesions across livestock and companion species.
+        </p>
+        <a id="summaryInspectBtn" href="/organ.html?organ=nostrils" class="info-cta-btn">
+          Inspect Nostrils Pathologies
+        </a>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/js/api-client.js"></script>
+  <script src="/js/orbit-ring.js"></script>
+</body>
+</html>
