@@ -1,9 +1,9 @@
-# RepraVet
+# RespiraVet
 
 ## Simple Folder Structure (No `assets` Subfolders)
 
 ```text
-RepraVet/
+RespiraVet/
 ├── server.js
 ├── package.json
 ├── data/
@@ -42,11 +42,11 @@ RepraVet/
 ```
 
 ## How to run locally
-1. Copy your image files directly into `RepraVet/public/images/` (using your exact original filenames—spaces like `nasal cavity.jpg` work automatically!).
-2. Open a terminal inside `RepraVet`:
+1. Copy your image files directly into `RespiraVet/public/images/` (using your exact original filenames—spaces like `nasal cavity.jpg` work automatically!).
+2. Open a terminal inside `RespiraVet`:
    ```bash
    npm install
    npm start
    ```
 3. Visit `http://localhost:3000/` in your browser.
-3.1 Or you can visit this website to see it `https://repra-vet.vercel.app` in your browser.
+3.1 Or you can visit this website to see it `https://respira-vet.vercel.app` in your browser.
