@@ -104,7 +104,7 @@ RespiraVet-main/
 ```
 ## How to run locally
 1. Open a terminal inside `RespiraVet`:
-   you must have node.js downloaded .. if you don't have then go to official website of node.js and download it `[https://](https://nodejs.org/en/download)`
+   you must have node.js downloaded .. if you don't have then go to official website of node.js and download it `https://nodejs.org/en/download`
    then once you have node.js 
    ```bash
    npm install
