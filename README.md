@@ -1,7 +1,7 @@
 # RespiraVet
 
 ## Simple Folder Structure (No `assets` Subfolders)
-``` Text
+```Tree
 RespiraVet-main/
 ├── config/
 │   └── db.js
@@ -103,11 +103,17 @@ RespiraVet-main/
 └── server.js
 ```
 ## How to run locally
-1. Copy your image files directly into `RespiraVet/public/images/` (using your exact original filenames—spaces like `nasal cavity.jpg` work automatically!).
-2. Open a terminal inside `RespiraVet`:
+1. Open a terminal inside `RespiraVet`:
+   you must have node.js downloaded .. if you don't have then go to official website of node.js and download it `[https://](https://nodejs.org/en/download)`
+   then once you have node.js 
    ```bash
    npm install
-   npm start
+   npm i express
+   npm i mongodb
    ```
-3. Visit `http://localhost:3000/` in your browser.
-3.1 Or you can visit this website to see it `https://respira-vet.vercel.app` in your browser.
+   all dependencies are installed then we run the server locally 
+   ```bash
+   node .\server.js
+   ```
+2. Visit `http://localhost:3000/` in your browser.
+3. Or the easiest way to visit our online website by that link `https://respira-vet.vercel.app` in your browser.
